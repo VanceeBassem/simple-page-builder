@@ -1,0 +1,47 @@
+{
+	"info": {
+		"_postman_id": "175b5599-21ab-4f8d-ae7e-d7414f1b228a",
+		"name": "WP-page-builder",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "26304527"
+	},
+	"item": [
+		{
+			"name": "http://localhost/wordpress/wp-json/pagebuilder/v1/create-pages",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "J8PlYAWr1LgtH9EioFW6WrjuSZfB7RNs1sGolj20bi3fg6TVjC9pjxxOiZpBN2WY",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"pages\": [\r\n    {\r\n      \"title\": \"About Our Company\",\r\n      \"content\": \"This is the about page content created via API.\",\r\n      \"status\": \"publish\"\r\n    },\r\n    {\r\n      \"title\": \"Contact Us\", \r\n      \"content\": \"Get in touch with us through this contact page.\",\r\n      \"status\": \"publish\"\r\n    },\r\n    {\r\n      \"title\": \"Services\",\r\n      \"content\": \"Here are the services we offer to our clients.\",\r\n      \"status\": \"draft\"\r\n    },\r\n    {\r\n      \"title\": \"Privacy Policy\",\r\n      \"content\": \"Read our privacy policy and terms of service.\",\r\n      \"status\": \"publish\"\r\n    }\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost/wordpress/wp-json/pagebuilder/v1/create-pages",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"wordpress",
+						"wp-json",
+						"pagebuilder",
+						"v1",
+						"create-pages"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
